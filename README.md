@@ -35,7 +35,7 @@ Backend engineering is my foundation — I design APIs and data flows first, the
 
 | Certification | Issuer |
 |---------------|--------|
-| **SQLD** (SQL Developer) | Korea Data Agency (한국데이터산업진흥원) |
+| **SQLD** (SQL Developer) | 한국데이터산업진흥원 |
 
 ---
 
