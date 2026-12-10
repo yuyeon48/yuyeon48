@@ -76,7 +76,7 @@ CS Student @ Dongduk Women's University (Feb 2027) · Seoul, South Korea
 ---
 ## 📜 자격증
 
-| 자격증 | 발급기관 | 취득일 |
+| 자격증 | 발급기관 |
 |--------|----------|--------|
 | **SQLD** (SQL 개발자) | 한국데이터산업진흥원 | 
 
