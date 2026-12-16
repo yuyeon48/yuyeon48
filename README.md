@@ -1,4 +1,4 @@
-# Hi, I'm Yuyeon 
+<picture><source media="(prefers-color-scheme: dark)" srcset="./hi.svg#dark"><img src="./hi.svg" alt="Hi, I'm Yuyeon. 금융 데이터에 관심 있는 백엔드 개발자 최유연" width="100%"></picture>
 
 CS Student @ Dongduk Women's University (Feb 2027) · Seoul, South Korea
 
