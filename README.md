@@ -3,6 +3,7 @@
 CS Student @ Dongduk Women's University (Feb 2027) · Seoul, South Korea
 
 ---
+
 ## 🛠 기술 스택
 
 **Backend**
